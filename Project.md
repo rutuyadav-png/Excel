@@ -1,7 +1,7 @@
 # Blinkit Grocery Sales Analysis (Excel Project)
 
 ## Dataset Used 
-[dataset link](https://github.com/rutuyadav-png/Excel/blob/main/blinkit%20dataset.xlsx)
+[dataset link](https://github.com/rutuyadav-png/Excel/commit/20df327d8297126acfb2e9a8bb2a3f92e60bede5)
 
 ## 📌 Project Overview
 This project analyzes grocery sales data from **Blinkit** to understand sales performance, customer ratings, and outlet efficiency. Using Microsoft Excel, the raw data was cleaned, analyzed with Pivot Tables, and visualized in an interactive dashboard using charts and slicers.
